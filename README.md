@@ -13,6 +13,7 @@
     <li>Python(con algunos proyectos de Computer Vision)</li>
     <li>HTML y CSS</li>
     <li>C++(para placas Arduino y ESP32)</li>
+    <li>Linux (manejo e instalación de sistemas)</li>
 </ul>
 
 ## 𑣲𝄞| mi tech stack
